@@ -1,0 +1,5 @@
+{
+  "name": "FoodLink – Smart Leftover Food Sharing Platform",
+  "description": "A platform connecting food donors with NGOs and volunteers to reduce food waste and feed the needy.",
+  "requestFramePermissions": ["geolocation"]
+}
